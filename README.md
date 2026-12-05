@@ -8,7 +8,7 @@
 
 <p align="center"><sub>Free &nbsp;·&nbsp; Windows 10 and 11 &nbsp;·&nbsp; macOS 14 and later &nbsp;·&nbsp; No account needed &nbsp;·&nbsp; Local-first</sub></p>
 
-<p align="center"><a href="https://github.com/lapakbangsa/Koaland/releases">Download Koaland v0.3.23</a></p>
+<p align="center"><a href="https://github.com/lapakbangsa/Koaland/releases">Download Koaland v0.3.24</a></p>
 
 ## Screenshots
 
@@ -46,13 +46,13 @@ The pictures are the island's pages as the app draws them, from the app's self-t
 
 ## Install
 
-Windows 10/11: download `Koaland-Setup-0.3.23.exe` from [Releases](https://github.com/lapakbangsa/Koaland/releases) and run it. It installs just for you and needs no admin rights. If Windows SmartScreen asks, choose "More info" → "Run anyway" — the installer is not code-signed. Your data lives in `%LOCALAPPDATA%\Koaland\`, the log in `%LOCALAPPDATA%\Koaland\koaland.log`.
+Windows 10/11: download `Koaland-Setup-0.3.24.exe` from [Releases](https://github.com/lapakbangsa/Koaland/releases) and run it. It installs just for you and needs no admin rights. If Windows SmartScreen asks, choose "More info" → "Run anyway" — the installer is not code-signed. Your data lives in `%LOCALAPPDATA%\Koaland\`, the log in `%LOCALAPPDATA%\Koaland\koaland.log`.
 
 Mac (macOS 14 and later, Apple Silicon and Intel): download `Koaland-0.3.22-mac.dmg` from [Releases](https://github.com/lapakbangsa/Koaland/releases), open it and drag Koaland into Applications. The Mac build is not signed with an Apple Developer ID yet, so the first time you open it, right-click the app → Open (or System Settings → Privacy & Security → Open Anyway).
 
 ## Status
 
-v0.3.23 is released for Windows and v0.3.22 for Mac — see [Releases](https://github.com/lapakbangsa/Koaland/releases). The Windows build is tested on a Windows PC; the Mac build is built and smoke-tested on GitHub's macOS runners and has not yet been tested on a real Mac.
+v0.3.24 is released for Windows and v0.3.22 for Mac — see [Releases](https://github.com/lapakbangsa/Koaland/releases). The Windows build is tested on a Windows PC; the Mac build is built and smoke-tested on GitHub's macOS runners and has not yet been tested on a real Mac.
 
 ## Licence
 
