@@ -1,0 +1,63 @@
+# Koaland
+
+<p align="center"><img src="assets/koa-icon-master.png" width="128" alt="Koaland icon: Koa the koala on a branch"></p>
+
+<h3 align="center">A living notch for Windows and Mac</h3>
+
+<p align="center">Like the Dynamic Island on a phone, for your computer. A small island hangs from the top of your screen, shows what's playing, counting down and arriving, and opens into quick pages when you point at it.</p>
+
+<p align="center"><sub>Free &nbsp;·&nbsp; Windows 10 and 11 &nbsp;·&nbsp; macOS 14 and later &nbsp;·&nbsp; No account needed &nbsp;·&nbsp; Local-first</sub></p>
+
+<p align="center"><a href="https://github.com/lapakbangsa/Koaland/releases">Download Koaland v0.3.23</a></p>
+
+## Screenshots
+
+<table>
+<tr>
+<td><img src="assets/10-page-media.png" alt="Music page: cover art, transport and synced lyrics"><br><sub><b>Music</b> — what's playing, with synced lyrics</sub></td>
+<td><img src="assets/11-page-focus.png" alt="Focus page: a 25-minute Pomodoro countdown"><br><sub><b>Focus</b> — 25-minute Pomodoro sessions</sub></td>
+</tr>
+<tr>
+<td><img src="assets/13-page-shelf.png" alt="Shelf page: files dropped on the island"><br><sub><b>Shelf</b> — files you drop on the island</sub></td>
+<td><img src="assets/15-page-tasks.png" alt="Tasks page: a checklist"><br><sub><b>Tasks</b> — a checklist in the island</sub></td>
+</tr>
+<tr>
+<td><img src="assets/page-system.png" alt="System page: CPU, GPU, memory, drives, network and battery"><br><sub><b>System</b> — CPU, GPU, memory, drives, network, power</sub></td>
+<td><img src="assets/03-media-activity.png" alt="The island at rest while music plays"><br><sub><b>At rest</b> — the island shrinks to a strip while music plays</sub></td>
+</tr>
+</table>
+
+The pictures are the island's pages as the app draws them, from the app's self-test shots. They will be retaken from a Windows build when the pages change.
+
+## What Koaland is
+
+- **No account, no server.** Everything runs on your computer: no sign-in, no sync, no subscription. Nothing in the app calls a Koaland server, because there isn't one.
+- **Music with synced lyrics.** Lyrics from LRCLIB (free, no key), with NetEase, QQ Music and KuGou as fallback; romaji for CJK. The lyrics popup follows the theme you use. Songs in VLC show up through VLC's free Windows SMTC plugin — no port or password to type in.
+- **Calendar is local.** Events are entered by hand or imported from `.ics` files, with Indonesian national holidays and world days built in. No Google Calendar / Gmail sync.
+- **Trade: IDX, global stocks and crypto from Yahoo Finance.** Prices come from Yahoo Finance chart v8 (`query1.finance.yahoo.com`), no key, delayed ~15 minutes; IHSG + up to 10 stocks in each of three lists (IDX, Global, Crypto). Search any listed stock or crypto by code or name, and remove rows in Edit mode. Market cap shows "—" (Yahoo does not provide it).
+- **Prayer Times is Indonesia + global.** Kemenag's 517 cities bundled offline in the Prayer add-on, Muhammadiyah + Hijriah KHGT, plus world cities (Umm al-Qura, MWL, ISNA, Diyanet, MUIS, …) and manual latitude/longitude entry.
+- **Control tab.** Wi-Fi (pick networks, connect, disconnect), Bluetooth, Keep awake, Dark mode, Lock, Microphone, Eye breaks, Screenshot, brightness and volume — plus an output-device picker, all in the Koaland theme.
+- **Weather.** Open-Meteo, free, no key: current conditions, next 12 hours and a 7-day range, with automatic location by IP and a city picker.
+- **Notification history, on by default.** Koaland's own notices (Prayer, Pomodoro, Tasks, Markets) with per-type switches and a privacy mode.
+- **Five themes, one mini strip.** Classic, Koa, Glass, Pill and Diorama; when a window is maximized the island shrinks to a 5-pixel strip that follows the theme.
+- **Add-ons, only if you switch them on.** Prayer, Caffeine, Script reader, System, Downloads, AI usage, Japanese readings and Screen recorder live on the Add-ons page. Nothing downloads until you switch one on; switching it off deletes its files. On Windows the Screen recorder is built in: switch it on and Koaland records the screen the island is on, with the system sound and microphone mixed in, to an MP4 in Videos\Koaland. The Record page picks the microphone, can composite the webcam into a corner, and Alt+Shift+R / Alt+Shift+P start, stop and pause from any app. Window and area recording aren't in the built-in recorder yet.
+- **Downloader add-on.** Save the video or sound of a link with yt-dlp — YouTube, TikTok, Instagram or X. Free, no account.
+- **Local-first by design.** On Windows, data lives in `%LOCALAPPDATA%\Koaland\` (cache, log, add-ons) and `%APPDATA%\Koaland\` (settings, tasks). On a Mac, in `~/Library/Application Support/Koaland/` (settings, data), `~/Library/Caches/Koaland/` and `~/Library/Logs/Koaland/`.
+
+## Install
+
+Windows 10/11: download `Koaland-Setup-0.3.23.exe` from [Releases](https://github.com/lapakbangsa/Koaland/releases) and run it. It installs just for you and needs no admin rights. If Windows SmartScreen asks, choose "More info" → "Run anyway" — the installer is not code-signed. Your data lives in `%LOCALAPPDATA%\Koaland\`, the log in `%LOCALAPPDATA%\Koaland\koaland.log`.
+
+Mac (macOS 14 and later, Apple Silicon and Intel): download `Koaland-0.3.22-mac.dmg` from [Releases](https://github.com/lapakbangsa/Koaland/releases), open it and drag Koaland into Applications. The Mac build is not signed with an Apple Developer ID yet, so the first time you open it, right-click the app → Open (or System Settings → Privacy & Security → Open Anyway).
+
+## Status
+
+v0.3.23 is released for Windows and v0.3.22 for Mac — see [Releases](https://github.com/lapakbangsa/Koaland/releases). The Windows build is tested on a Windows PC; the Mac build is built and smoke-tested on GitHub's macOS runners and has not yet been tested on a real Mac.
+
+## Licence
+
+MIT — see [`LICENSE`](LICENSE) and [`THIRD-PARTY-NOTICES.txt`](THIRD-PARTY-NOTICES.txt). Koaland's own brand (name, koala mark, installer art) is Koaland's; the underlying code keeps the MIT licence and the Jatevo Labs attribution. The adzan audio in the Prayer add-on is CC BY-SA 4.0 (Atcovi, via Wikimedia Commons) — see [`THIRD-PARTY-NOTICES.txt`](THIRD-PARTY-NOTICES.txt).
+
+## Acknowledgements
+
+Koaland is a fork of [Oyenza Studio](https://github.com/lucacadalora/oyenza-studio) by lucacadalora — the original Dynamic Island for Windows. Thank you for the foundation this app is built on.
