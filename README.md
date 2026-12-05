@@ -57,7 +57,3 @@ v0.3.24 is released for Windows and v0.3.22 for Mac — see [Releases](https://g
 ## Licence
 
 MIT — see [`LICENSE`](LICENSE) and [`THIRD-PARTY-NOTICES.txt`](THIRD-PARTY-NOTICES.txt). Koaland's own brand (name, koala mark, installer art) is Koaland's; the underlying code keeps the MIT licence and the Jatevo Labs attribution. The adzan audio in the Prayer add-on is CC BY-SA 4.0 (Atcovi, via Wikimedia Commons) — see [`THIRD-PARTY-NOTICES.txt`](THIRD-PARTY-NOTICES.txt).
-
-## Acknowledgements
-
-Koaland is a fork of [Oyenza Studio](https://github.com/lucacadalora/oyenza-studio) by lucacadalora — the original Dynamic Island for Windows. Thank you for the foundation this app is built on.
