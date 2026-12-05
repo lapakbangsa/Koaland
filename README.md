@@ -14,20 +14,28 @@
 
 <table>
 <tr>
-<td><img src="assets/10-page-media.png" alt="Music page: cover art, transport and synced lyrics"><br><sub><b>Music</b> — what's playing, with synced lyrics</sub></td>
-<td><img src="assets/11-page-focus.png" alt="Focus page: a 25-minute Pomodoro countdown"><br><sub><b>Focus</b> — 25-minute Pomodoro sessions</sub></td>
+<td><img src="assets/page-home.png" alt="Home page: clock, day summary, music, search, Focus Timer and controls"><br><sub><b>Home</b> — clock, day summary, music, search, Focus Timer and controls</sub></td>
+<td><img src="assets/page-music.png" alt="Music page: cover art, transport and synced lyrics"><br><sub><b>Music</b> — what's playing, with synced lyrics</sub></td>
 </tr>
 <tr>
-<td><img src="assets/13-page-shelf.png" alt="Shelf page: files dropped on the island"><br><sub><b>Shelf</b> — files you drop on the island</sub></td>
-<td><img src="assets/15-page-tasks.png" alt="Tasks page: a checklist"><br><sub><b>Tasks</b> — a checklist in the island</sub></td>
+<td><img src="assets/share-lyrics.png" alt="Share Lyrics Studio: a Doodle lyric card with style, ratio and lyric line choices"><br><sub><b>Share Lyrics Studio</b> — turn selected lyric lines into a card</sub></td>
+<td><img src="assets/page-record.png" alt="Record page: Screen, Window and Area choices, camera, microphone and system audio"><br><sub><b>Record</b> — screen, window and area recording</sub></td>
 </tr>
 <tr>
-<td><img src="assets/page-system.png" alt="System page: CPU, GPU, memory, drives, network and battery"><br><sub><b>System</b> — CPU, GPU, memory, drives, network, power</sub></td>
-<td><img src="assets/03-media-activity.png" alt="The island at rest while music plays"><br><sub><b>At rest</b> — the island shrinks to a strip while music plays</sub></td>
+<td><img src="assets/page-today.png" alt="Today page: a month calendar and today's date"><br><sub><b>Today</b> — local calendar, holidays and events</sub></td>
+<td><img src="assets/page-focus.png" alt="Focus page: a 25-minute Pomodoro countdown"><br><sub><b>Focus</b> — 25-minute Pomodoro sessions</sub></td>
+</tr>
+<tr>
+<td><img src="assets/page-weather.png" alt="Weather page: current conditions, hourly forecast and five-day forecast"><br><sub><b>Weather</b> — current conditions, hourly and five-day forecasts</sub></td>
+<td><img src="assets/page-trade.png" alt="Trade page: stock list and price chart"><br><sub><b>Trade</b> — IDX, global stocks and crypto</sub></td>
+</tr>
+<tr>
+<td><img src="assets/page-control.png" alt="Control page: Wi-Fi, Bluetooth, dark mode, microphone, brightness and volume"><br><sub><b>Control</b> — quick settings and sound</sub></td>
+<td><img src="assets/page-system.png" alt="System page: CPU, GPU, memory, drives, network and top processes"><br><sub><b>System</b> — CPU, GPU, memory, drives, network and processes</sub></td>
 </tr>
 </table>
 
-The pictures are the island's pages as the app draws them, from the app's self-test shots. They will be retaken from a Windows build when the pages change.
+Screenshots from Koaland running on Windows.
 
 ## What Koaland is
 
