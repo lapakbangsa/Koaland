@@ -8,7 +8,7 @@
 
 <p align="center"><sub>Free &nbsp;·&nbsp; Windows 10 and 11 &nbsp;·&nbsp; macOS 14 and later &nbsp;·&nbsp; No account needed &nbsp;·&nbsp; Local-first</sub></p>
 
-<p align="center"><a href="https://github.com/lapakbangsa/Koaland/releases">Download Koaland v0.4.0</a></p>
+<p align="center"><a href="https://github.com/lapakbangsa/Koaland/releases">Download Koaland v0.4.1</a></p>
 
 ## Screenshots
 
@@ -59,13 +59,13 @@ Screenshots from Koaland running on Windows.
 
 ## Install
 
-Windows 10/11: download `Koaland-Setup-0.4.0.exe` from [Releases](https://github.com/lapakbangsa/Koaland/releases) and run it. It installs just for you and needs no admin rights. If Windows SmartScreen asks, choose "More info" → "Run anyway" — the installer is not code-signed. Settings and tasks live in `%APPDATA%\Koaland\`; cache, add-on files and the log (`koaland.log`) live in `%LOCALAPPDATA%\Koaland\`.
+Windows 10/11: download `Koaland-Setup-0.4.1.exe` from [Releases](https://github.com/lapakbangsa/Koaland/releases) and run it. It installs just for you and needs no admin rights. If Windows SmartScreen asks, choose "More info" → "Run anyway" — the installer is not code-signed. Settings and tasks live in `%APPDATA%\Koaland\`; cache, add-on files and the log (`koaland.log`) live in `%LOCALAPPDATA%\Koaland\`.
 
-Mac (macOS 14 and later, Apple Silicon and Intel): download `Koaland-0.4.0-mac.dmg` from [Releases](https://github.com/lapakbangsa/Koaland/releases), open it and drag Koaland into Applications. The Mac build is not signed with an Apple Developer ID yet, so the first time you open it, right-click the app → Open (or System Settings → Privacy & Security → Open Anyway).
+Mac (macOS 14 and later, Apple Silicon and Intel): download `Koaland-0.4.1-mac.dmg` from [Releases](https://github.com/lapakbangsa/Koaland/releases), open it and drag Koaland into Applications. The Mac build is not signed with an Apple Developer ID yet, so the first time you open it, right-click the app → Open (or System Settings → Privacy & Security → Open Anyway).
 
 ## Status
 
-v0.4.0 is released for Windows and Mac — see [Releases](https://github.com/lapakbangsa/Koaland/releases). The Windows build is tested on a Windows PC; the Mac build is built and smoke-tested on GitHub's macOS runners and has not yet been tested on a real Mac.
+v0.4.1 is released for Windows and Mac — see [Releases](https://github.com/lapakbangsa/Koaland/releases). The Windows build is tested on a Windows PC; the Mac build is built and smoke-tested on GitHub's macOS runners and has not yet been tested on a real Mac.
 
 ## Licence
 
