@@ -1,0 +1,44 @@
+<p align="center"><img src="art/koa-icon-260.png" width="260" alt="Koaland icon: Koa the koala on a branch"></p>
+
+<h1 align="center">22 downloads</h1>
+
+<p align="center">of Koaland for Windows and Mac, from GitHub since 5 Dec 2026<br>Latest release, 0.4.1: <b>4</b> · Last 7 days: <b>22</b> · <b>0</b> stars on GitHub</p>
+
+<p align="center"><img src="downloads.svg" width="820" alt="Bar chart of downloads per release: 0.4.1 4, 0.4.0 6, 0.3.24 5, 0.3.23 3, 0.3.22 2, 0.3.21 1, previous-0.2.9 1"></p>
+
+## Per release
+
+| Release | Published | Windows latest | Windows versioned | Mac DMG | Total |
+| --- | --- | --: | --: | --: | --: |
+| [0.4.1](https://github.com/lapakbangsa/Koaland/releases/tag/v0.4.1) | 7 Dec 2026 | 1 | 1 | 2 | 4 |
+| [0.4.0](https://github.com/lapakbangsa/Koaland/releases/tag/v0.4.0) | 7 Dec 2026 | 1 | 2 | 3 | 6 |
+| [0.3.24](https://github.com/lapakbangsa/Koaland/releases/tag/v0.3.24) | 5 Dec 2026 | 3 | 2 | — | 5 |
+| [0.3.23](https://github.com/lapakbangsa/Koaland/releases/tag/v0.3.23) | 5 Dec 2026 | 2 | 1 | — | 3 |
+| [0.3.22](https://github.com/lapakbangsa/Koaland/releases/tag/v0.3.22) | 5 Dec 2026 | — | 1 | 1 | 2 |
+| [0.3.21](https://github.com/lapakbangsa/Koaland/releases/tag/v0.3.21) | 5 Dec 2026 | — | 1 | — | 1 |
+| [previous-0.2.9](https://github.com/lapakbangsa/Koaland/releases/tag/previous-0.2.9) | 5 Dec 2026 | — | 1 | — | 1 |
+| **All releases** | | **7** | **9** | **6** | **22** |
+
+## Per day
+
+| Day | Downloads |
+| --- | --: |
+| Today | 22 |
+
+## On GitHub
+
+0 stars · 0 forks · 0 watching
+
+<details>
+<summary>How we count</summary>
+
+- GitHub counts every download of a release file. These numbers count only the Windows installers, Mac DMGs and portable app files; licence and notice files are left out.
+- GitHub updates its counters every few minutes, so for a while a counter may not show a CI download that is already taken off. Each file's number keeps its highest reading, so numbers only go up.
+- Still in the numbers: our own check of each new release (one download through the Download button) and any bots. GitHub can't tell those apart.
+- Koaland itself sends nothing: no accounts, no tracking. These are GitHub's download counters, read every hour.
+- GitHub keeps no dates for downloads, so everything before the first reading counts on 7 Dec 2026.
+- Page views and clones are not recorded.
+
+</details>
+
+<sub>Updated 7 Dec 2026, 11:17 UTC by [Download stats](https://github.com/lapakbangsa/Koaland/actions/workflows/metrics.yml), every hour · Data: [downloads](data/downloads.csv), [CI downloads](data/ci-downloads.csv), [stars](data/repo.csv), [summary.json](summary.json)</sub>
