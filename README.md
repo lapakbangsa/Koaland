@@ -10,6 +10,8 @@
 
 <p align="center"><a href="https://github.com/lapakbangsa/Koaland/releases">Download Koaland v0.4.1</a></p>
 
+<p align="center"><a href="https://github.com/lapakbangsa/Koaland/tree/metrics"><img src="https://raw.githubusercontent.com/lapakbangsa/Koaland/metrics/badge.svg" alt="Koaland download count"></a></p>
+
 ## Screenshots
 
 <table>
