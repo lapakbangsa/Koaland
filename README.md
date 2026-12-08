@@ -38,7 +38,7 @@
 <td><img src="assets/page-system.png" alt="System page: CPU, GPU, memory, drives, network and top processes"><br><sub><b>System</b> — CPU, GPU, memory, drives, network and processes</sub></td>
 </tr>
 <tr>
-<td><img src="assets/page-clipboard.png" alt="Clipboard page: copied image, video, folder and files with search and label filters"><br><sub><b>Clipboard</b> — the last 30 copied texts, links, images and files, in memory only</sub></td>
+<td><img src="assets/page-clipboard.png" alt="Clipboard page: search, label filters and an empty copied-items list"><br><sub><b>Clipboard</b> — the last 30 copied texts, links, images and files, in memory only</sub></td>
 <td></td>
 </tr>
 </table>
