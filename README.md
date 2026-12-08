@@ -67,11 +67,11 @@ Windows 10/11: download `Koaland-Setup-0.4.3.exe` from [Releases](https://github
 
 Microsoft Store: [Koaland on Microsoft Store](https://apps.microsoft.com/detail/9NTSN95W9T5L). The Store version is still v0.3.24, without Downloader and AI usage; the v0.4.3 update is being submitted.
 
-Mac (macOS 14 and later, Apple Silicon and Intel): download `Koaland-0.4.1-mac.dmg` from [Releases](https://github.com/lapakbangsa/Koaland/releases), open it and drag Koaland into Applications. The Mac build is not signed with an Apple Developer ID yet, so the first time you open it, right-click the app → Open (or System Settings → Privacy & Security → Open Anyway).
+Mac (macOS 14 and later, Apple Silicon and Intel): download `Koaland-0.4.3-mac.dmg` from [Releases](https://github.com/lapakbangsa/Koaland/releases), open it and drag Koaland into Applications. The Mac build is not signed with an Apple Developer ID yet, so the first time you open it, right-click the app → Open (or System Settings → Privacy & Security → Open Anyway).
 
 ## Status
 
-v0.4.3 is released for Windows; Mac stays on v0.4.1 for now — see [Releases](https://github.com/lapakbangsa/Koaland/releases). The Windows build is tested on a Windows PC; the Mac build is built and smoke-tested on GitHub's macOS runners and has not yet been tested on a real Mac.
+v0.4.3 is released for Windows and Mac — see [Releases](https://github.com/lapakbangsa/Koaland/releases). The Windows build is tested on a Windows PC; the Mac build is built on a Codemagic macOS machine and has not yet been tested on a real Mac.
 
 ## Licence
 
