@@ -10,7 +10,7 @@
 
 <p align="center"><a href="https://github.com/lapakbangsa/Koaland/releases">Download Koaland v0.4.3</a> &nbsp;·&nbsp; <a href="https://apps.microsoft.com/detail/9NTSN95W9T5L">Get it from Microsoft Store</a></p>
 
-<p align="center"><sub>The Microsoft Store version is still v0.3.24, without Downloader and AI usage. The v0.4.3 update is being submitted.</sub></p>
+<p align="center"><sub>The Microsoft Store version is still v0.3.24, without Downloader and AI usage. The v0.4.3 update is in certification.</sub></p>
 
 <p align="center"><a href="https://github.com/lapakbangsa/Koaland/tree/metrics"><img src="https://raw.githubusercontent.com/lapakbangsa/Koaland/metrics/badge.svg" alt="Koaland download count"></a></p>
 
@@ -65,7 +65,7 @@ Screenshots from Koaland running on Windows.
 
 Windows 10/11: download `Koaland-Setup-0.4.3.exe` from [Releases](https://github.com/lapakbangsa/Koaland/releases) and run it. It installs just for you and needs no admin rights. If Windows SmartScreen asks, choose "More info" → "Run anyway" — the installer is not code-signed. Settings and tasks live in `%APPDATA%\Koaland\`; cache, add-on files and the log (`koaland.log`) live in `%LOCALAPPDATA%\Koaland\`.
 
-Microsoft Store: [Koaland on Microsoft Store](https://apps.microsoft.com/detail/9NTSN95W9T5L). The Store version is still v0.3.24, without Downloader and AI usage; the v0.4.3 update is being submitted.
+Microsoft Store: [Koaland on Microsoft Store](https://apps.microsoft.com/detail/9NTSN95W9T5L). The Store version is still v0.3.24, without Downloader and AI usage; the v0.4.3 update is in certification.
 
 Mac (macOS 14 and later, Apple Silicon and Intel): download `Koaland-0.4.3-mac.dmg` from [Releases](https://github.com/lapakbangsa/Koaland/releases), open it and drag Koaland into Applications. The Mac build is not signed with an Apple Developer ID yet, so the first time you open it, right-click the app → Open (or System Settings → Privacy & Security → Open Anyway).
 
