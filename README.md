@@ -1,6 +1,6 @@
 # Koaland
 
-<p align="center"><img src="assets/koa-icon-master.png" width="128" alt="Koaland icon: Koa the koala on a branch"></p>
+<p align="center"><img src="assets/koa-icon-master.png" width="128" alt="Koaland icon: Koa the koala"></p>
 
 <h3 align="center">A living notch for Windows and Mac</h3>
 
