@@ -39,7 +39,15 @@
 </tr>
 <tr>
 <td><img src="assets/page-clipboard.png" alt="Clipboard page: search, label filters and an empty copied-items list"><br><sub><b>Clipboard</b>: the last 30 copied texts, links, images and files, kept until the PC restarts</sub></td>
-<td></td>
+<td><img src="assets/page-downloads.png" alt="Downloads page: Pick media for a mixed photo and video post"><br><sub><b>Downloads</b> — video, sound or image, with Pick media for mixed posts</sub></td>
+</tr>
+<tr>
+<td><img src="assets/page-prayer.png" alt="Prayer page: next prayer countdown and today's schedule"><br><sub><b>Prayer</b> — offline prayer times, Dhuha bell is Tone or Silent</sub></td>
+<td><img src="assets/page-caffeine.png" alt="Caffeine page: current level, cup and day curve"><br><sub><b>Caffeine</b> — your level through the day and last call</sub></td>
+</tr>
+<tr>
+<td><img src="assets/page-addons.png" alt="Add-ons page: add-on list with on and off switches"><br><sub><b>Add-ons</b> — turn on only what you use</sub></td>
+<td><img src="assets/page-settings.png" alt="Settings: theme, idle look and menu tabs"><br><sub><b>Settings</b> — theme, idle look and tabs</sub></td>
 </tr>
 </table>
 
