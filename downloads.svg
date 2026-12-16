@@ -19,13 +19,13 @@
 <path d="M92.0,363.0H428.5A4.0,4.0 0 0 1 432.5,367.0V377.0A4.0,4.0 0 0 1 428.5,381.0H92.0Z" fill="#D9661C"/>
 <path d="M92.0,395.0H315.0A4.0,4.0 0 0 1 319.0,399.0V409.0A4.0,4.0 0 0 1 315.0,413.0H92.0Z" fill="#D9661C"/>
 <path d="M92.0,427.0H428.5A4.0,4.0 0 0 1 432.5,431.0V441.0A4.0,4.0 0 0 1 428.5,445.0H92.0Z" fill="#D9661C"/>
-<path d="M82.1,684.0V578.0A4.0,4.0 0 0 1 86.1,574.0H102.1A4.0,4.0 0 0 1 106.1,578.0V684.0Z" fill="#D9661C"/>
-<path d="M164.2,684.0V668.0A4.0,4.0 0 0 1 168.2,664.0H184.2A4.0,4.0 0 0 1 188.2,668.0V684.0Z" fill="#D9661C"/>
-<path d="M328.4,684.0V673.0A4.0,4.0 0 0 1 332.4,669.0H348.4A4.0,4.0 0 0 1 352.4,673.0V684.0Z" fill="#D9661C"/>
-<path d="M410.5,684.0V653.0A4.0,4.0 0 0 1 414.5,649.0H430.5A4.0,4.0 0 0 1 434.5,653.0V684.0Z" fill="#D9661C"/>
-<path d="M492.6,684.0V683.0A4.0,4.0 0 0 1 496.6,679.0H512.6A4.0,4.0 0 0 1 516.6,683.0V684.0Z" fill="#D9661C"/>
-<path d="M574.7,684.0V668.0A4.0,4.0 0 0 1 578.7,664.0H594.7A4.0,4.0 0 0 1 598.7,668.0V684.0Z" fill="#D9661C"/>
-<path d="M738.9,684.0V673.0A4.0,4.0 0 0 1 742.9,669.0H758.9A4.0,4.0 0 0 1 762.9,673.0V684.0Z" fill="#D9661C"/>
+<path d="M78.0,684.0V578.0A4.0,4.0 0 0 1 82.0,574.0H98.0A4.0,4.0 0 0 1 102.0,578.0V684.0Z" fill="#D9661C"/>
+<path d="M151.9,684.0V668.0A4.0,4.0 0 0 1 155.9,664.0H171.9A4.0,4.0 0 0 1 175.9,668.0V684.0Z" fill="#D9661C"/>
+<path d="M299.7,684.0V673.0A4.0,4.0 0 0 1 303.7,669.0H319.7A4.0,4.0 0 0 1 323.7,673.0V684.0Z" fill="#D9661C"/>
+<path d="M373.6,684.0V653.0A4.0,4.0 0 0 1 377.6,649.0H393.6A4.0,4.0 0 0 1 397.6,653.0V684.0Z" fill="#D9661C"/>
+<path d="M447.5,684.0V683.0A4.0,4.0 0 0 1 451.5,679.0H467.5A4.0,4.0 0 0 1 471.5,683.0V684.0Z" fill="#D9661C"/>
+<path d="M521.4,684.0V668.0A4.0,4.0 0 0 1 525.4,664.0H541.4A4.0,4.0 0 0 1 545.4,668.0V684.0Z" fill="#D9661C"/>
+<path d="M669.2,684.0V673.0A4.0,4.0 0 0 1 673.2,669.0H689.2A4.0,4.0 0 0 1 693.2,673.0V684.0Z" fill="#D9661C"/>
 <text x="28.0" y="44.0" font-size="16" fill="#2B1B10" font-weight="600">Downloads per release</text>
 <text x="82.0" y="88.0" font-size="14" fill="#6B5442" text-anchor="end" style="font-variant-numeric: tabular-nums">0.7.0</text>
 <text x="440.5" y="88.5" font-size="14" fill="#2B1B10" font-weight="600">3</text>
@@ -52,13 +52,13 @@
 <text x="82.0" y="440.0" font-size="14" fill="#6B5442" text-anchor="end" style="font-variant-numeric: tabular-nums">2 older</text>
 <text x="440.5" y="440.5" font-size="14" fill="#2B1B10" font-weight="600">3</text>
 <text x="28.0" y="496.0" font-size="16" fill="#2B1B10" font-weight="600">Downloads per day</text>
-<text x="750.9" y="662.0" font-size="13" fill="#2B1B10" font-weight="600" text-anchor="middle">3</text>
-<text x="94.1" y="567.0" font-size="13" fill="#2B1B10" font-weight="600" text-anchor="middle">22</text>
+<text x="755.1" y="677.0" font-size="13" fill="#2B1B10" font-weight="600" text-anchor="middle">0</text>
+<text x="90.0" y="567.0" font-size="13" fill="#2B1B10" font-weight="600" text-anchor="middle">22</text>
 <text x="43.0" y="688.5" font-size="12" fill="#7A6450" text-anchor="end" style="font-variant-numeric: tabular-nums">0</text>
 <text x="43.0" y="638.5" font-size="12" fill="#7A6450" text-anchor="end" style="font-variant-numeric: tabular-nums">10</text>
 <text x="43.0" y="588.5" font-size="12" fill="#7A6450" text-anchor="end" style="font-variant-numeric: tabular-nums">20</text>
 <text x="43.0" y="538.5" font-size="12" fill="#7A6450" text-anchor="end" style="font-variant-numeric: tabular-nums">30</text>
-<text x="750.9" y="704.0" font-size="12" fill="#7A6450" text-anchor="middle">15 Dec</text>
-<text x="176.2" y="704.0" font-size="12" fill="#7A6450" text-anchor="middle">8 Dec</text>
+<text x="755.1" y="704.0" font-size="12" fill="#7A6450" text-anchor="middle">16 Dec</text>
+<text x="237.8" y="704.0" font-size="12" fill="#7A6450" text-anchor="middle">9 Dec</text>
 </g>
 </svg>
