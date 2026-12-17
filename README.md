@@ -1,16 +1,16 @@
 <p align="center"><img src="art/koa-icon-260.png" width="260" alt="Koaland icon: Koa the koala on a branch"></p>
 
-<h1 align="center">51 downloads</h1>
+<h1 align="center">52 downloads</h1>
 
-<p align="center">of Koaland for Windows and Mac, from GitHub since 5 Dec 2026<br>Latest release, 0.8.1: <b>2</b> · Last 7 days: <b>22</b> · <b>0</b> stars on GitHub</p>
+<p align="center">of Koaland for Windows and Mac, from GitHub since 5 Dec 2026<br>Latest release, 0.8.1: <b>3</b> · Last 7 days: <b>23</b> · <b>0</b> stars on GitHub</p>
 
-<p align="center"><img src="downloads.svg" width="820" alt="Bar chart of downloads per release: 0.8.1 2, 0.8.0 5, 0.7.0 3, 0.6.1 4, 0.6.0 6, 0.5.0 3, 0.4.3 3, 0.4.2 2, 0.4.1 4, 0.4.0 6, 0.3.24 5, 4 older 8; and per day, for the last 11 days"></p>
+<p align="center"><img src="downloads.svg" width="820" alt="Bar chart of downloads per release: 0.8.1 3, 0.8.0 5, 0.7.0 3, 0.6.1 4, 0.6.0 6, 0.5.0 3, 0.4.3 3, 0.4.2 2, 0.4.1 4, 0.4.0 6, 0.3.24 5, 4 older 8; and per day, for the last 11 days"></p>
 
 ## Per release
 
 | Release | Published | Windows latest | Windows versioned | Mac DMG | Total |
 | --- | --- | --: | --: | --: | --: |
-| [0.8.1](https://github.com/lapakbangsa/Koaland/releases/tag/v0.8.1) | 16 Dec 2026 | 1 | 0 | 1 | 2 |
+| [0.8.1](https://github.com/lapakbangsa/Koaland/releases/tag/v0.8.1) | 16 Dec 2026 | 1 | 1 | 1 | 3 |
 | [0.8.0](https://github.com/lapakbangsa/Koaland/releases/tag/v0.8.0) | 16 Dec 2026 | 0 | 3 | 2 | 5 |
 | [0.7.0](https://github.com/lapakbangsa/Koaland/releases/tag/v0.7.0) | 15 Dec 2026 | 0 | 2 | 1 | 3 |
 | [0.6.1](https://github.com/lapakbangsa/Koaland/releases/tag/v0.6.1) | 13 Dec 2026 | 1 | 1 | 2 | 4 |
@@ -25,13 +25,13 @@
 | [0.3.22](https://github.com/lapakbangsa/Koaland/releases/tag/v0.3.22) | 5 Dec 2026 | — | 1 | 1 | 2 |
 | [0.3.21](https://github.com/lapakbangsa/Koaland/releases/tag/v0.3.21) | 5 Dec 2026 | — | 2 | — | 2 |
 | [previous-0.2.9](https://github.com/lapakbangsa/Koaland/releases/tag/previous-0.2.9) | 5 Dec 2026 | — | 1 | — | 1 |
-| **All releases** | | **11** | **20** | **20** | **51** |
+| **All releases** | | **11** | **21** | **20** | **52** |
 
 ## Per day
 
 | Day | Downloads |
 | --- | --: |
-| Today | 0 |
+| Today | 1 |
 | 16 Dec 2026 | 7 |
 | 15 Dec 2026 | 3 |
 | 14 Dec 2026 | 0 |
@@ -59,4 +59,4 @@
 
 </details>
 
-<sub>Updated 17 Dec 2026, 00:14 UTC by [Download stats](https://github.com/lapakbangsa/Koaland/actions/workflows/metrics.yml), every hour · Data: [downloads](data/downloads.csv), [CI downloads](data/ci-downloads.csv), [stars](data/repo.csv), [summary.json](summary.json)</sub>
+<sub>Updated 17 Dec 2026, 04:27 UTC by [Download stats](https://github.com/lapakbangsa/Koaland/actions/workflows/metrics.yml), every hour · Data: [downloads](data/downloads.csv), [CI downloads](data/ci-downloads.csv), [stars](data/repo.csv), [summary.json](summary.json)</sub>
