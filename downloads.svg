@@ -3,8 +3,7 @@
 <rect width="820" height="730" rx="16" fill="#FFF1DE"/>
 <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Helvetica, Arial, sans-serif">
 <path d="M91.5,68.0L91.5,448.0" stroke="#D8BF9C" stroke-width="1"/>
-<path d="M53.0,634.5L743.9,634.5" stroke="#EAD7BC" stroke-width="1"/>
-<path d="M766.2,634.5L792.0,634.5" stroke="#EAD7BC" stroke-width="1"/>
+<path d="M53.0,634.5L792.0,634.5" stroke="#EAD7BC" stroke-width="1"/>
 <path d="M53.0,584.5L792.0,584.5" stroke="#EAD7BC" stroke-width="1"/>
 <path d="M53.0,534.5L792.0,534.5" stroke="#EAD7BC" stroke-width="1"/>
 <path d="M53.0,684.5L792.0,684.5" stroke="#D8BF9C" stroke-width="1"/>
@@ -20,14 +19,14 @@
 <path d="M92.0,363.0H598.8A4.0,4.0 0 0 1 602.8,367.0V377.0A4.0,4.0 0 0 1 598.8,381.0H92.0Z" fill="#D9661C"/>
 <path d="M92.0,395.0H513.6A4.0,4.0 0 0 1 517.6,399.0V409.0A4.0,4.0 0 0 1 513.6,413.0H92.0Z" fill="#D9661C"/>
 <path d="M92.0,427.0H769.0A4.0,4.0 0 0 1 773.0,431.0V441.0A4.0,4.0 0 0 1 769.0,445.0H92.0Z" fill="#D9661C"/>
-<path d="M78.0,684.0V578.0A4.0,4.0 0 0 1 82.0,574.0H98.0A4.0,4.0 0 0 1 102.0,578.0V684.0Z" fill="#D9661C"/>
-<path d="M151.9,684.0V668.0A4.0,4.0 0 0 1 155.9,664.0H171.9A4.0,4.0 0 0 1 175.9,668.0V684.0Z" fill="#D9661C"/>
-<path d="M299.7,684.0V673.0A4.0,4.0 0 0 1 303.7,669.0H319.7A4.0,4.0 0 0 1 323.7,673.0V684.0Z" fill="#D9661C"/>
-<path d="M373.6,684.0V653.0A4.0,4.0 0 0 1 377.6,649.0H393.6A4.0,4.0 0 0 1 397.6,653.0V684.0Z" fill="#D9661C"/>
-<path d="M447.5,684.0V683.0A4.0,4.0 0 0 1 451.5,679.0H467.5A4.0,4.0 0 0 1 471.5,683.0V684.0Z" fill="#D9661C"/>
-<path d="M521.4,684.0V668.0A4.0,4.0 0 0 1 525.4,664.0H541.4A4.0,4.0 0 0 1 545.4,668.0V684.0Z" fill="#D9661C"/>
-<path d="M669.2,684.0V673.0A4.0,4.0 0 0 1 673.2,669.0H689.2A4.0,4.0 0 0 1 693.2,673.0V684.0Z" fill="#D9661C"/>
-<path d="M743.1,684.0V653.0A4.0,4.0 0 0 1 747.1,649.0H763.1A4.0,4.0 0 0 1 767.1,653.0V684.0Z" fill="#D9661C"/>
+<path d="M74.6,684.0V578.0A4.0,4.0 0 0 1 78.6,574.0H94.6A4.0,4.0 0 0 1 98.6,578.0V684.0Z" fill="#D9661C"/>
+<path d="M141.8,684.0V668.0A4.0,4.0 0 0 1 145.8,664.0H161.8A4.0,4.0 0 0 1 165.8,668.0V684.0Z" fill="#D9661C"/>
+<path d="M276.1,684.0V673.0A4.0,4.0 0 0 1 280.1,669.0H296.1A4.0,4.0 0 0 1 300.1,673.0V684.0Z" fill="#D9661C"/>
+<path d="M343.3,684.0V653.0A4.0,4.0 0 0 1 347.3,649.0H363.3A4.0,4.0 0 0 1 367.3,653.0V684.0Z" fill="#D9661C"/>
+<path d="M410.5,684.0V683.0A4.0,4.0 0 0 1 414.5,679.0H430.5A4.0,4.0 0 0 1 434.5,683.0V684.0Z" fill="#D9661C"/>
+<path d="M477.7,684.0V668.0A4.0,4.0 0 0 1 481.7,664.0H497.7A4.0,4.0 0 0 1 501.7,668.0V684.0Z" fill="#D9661C"/>
+<path d="M612.0,684.0V673.0A4.0,4.0 0 0 1 616.0,669.0H632.0A4.0,4.0 0 0 1 636.0,673.0V684.0Z" fill="#D9661C"/>
+<path d="M679.2,684.0V653.0A4.0,4.0 0 0 1 683.2,649.0H699.2A4.0,4.0 0 0 1 703.2,653.0V684.0Z" fill="#D9661C"/>
 <text x="28.0" y="44.0" font-size="16" fill="#2B1B10" font-weight="600">Downloads per release</text>
 <text x="82.0" y="88.0" font-size="14" fill="#6B5442" text-anchor="end" style="font-variant-numeric: tabular-nums">0.8.1</text>
 <text x="270.3" y="88.5" font-size="14" fill="#2B1B10" font-weight="600">2</text>
@@ -54,13 +53,13 @@
 <text x="82.0" y="440.0" font-size="14" fill="#6B5442" text-anchor="end" style="font-variant-numeric: tabular-nums">4 older</text>
 <text x="781.0" y="440.5" font-size="14" fill="#2B1B10" font-weight="600">8</text>
 <text x="28.0" y="496.0" font-size="16" fill="#2B1B10" font-weight="600">Downloads per day</text>
-<text x="755.1" y="642.0" font-size="13" fill="#2B1B10" font-weight="600" text-anchor="middle">7</text>
-<text x="90.0" y="567.0" font-size="13" fill="#2B1B10" font-weight="600" text-anchor="middle">22</text>
+<text x="758.4" y="677.0" font-size="13" fill="#2B1B10" font-weight="600" text-anchor="middle">0</text>
+<text x="86.6" y="567.0" font-size="13" fill="#2B1B10" font-weight="600" text-anchor="middle">22</text>
 <text x="43.0" y="688.5" font-size="12" fill="#7A6450" text-anchor="end" style="font-variant-numeric: tabular-nums">0</text>
 <text x="43.0" y="638.5" font-size="12" fill="#7A6450" text-anchor="end" style="font-variant-numeric: tabular-nums">10</text>
 <text x="43.0" y="588.5" font-size="12" fill="#7A6450" text-anchor="end" style="font-variant-numeric: tabular-nums">20</text>
 <text x="43.0" y="538.5" font-size="12" fill="#7A6450" text-anchor="end" style="font-variant-numeric: tabular-nums">30</text>
-<text x="755.1" y="704.0" font-size="12" fill="#7A6450" text-anchor="middle">16 Dec</text>
-<text x="237.8" y="704.0" font-size="12" fill="#7A6450" text-anchor="middle">9 Dec</text>
+<text x="758.4" y="704.0" font-size="12" fill="#7A6450" text-anchor="middle">17 Dec</text>
+<text x="288.1" y="704.0" font-size="12" fill="#7A6450" text-anchor="middle">10 Dec</text>
 </g>
 </svg>
