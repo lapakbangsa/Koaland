@@ -7,7 +7,7 @@
 <path d="M53.0,584.5L792.0,584.5" stroke="#EAD7BC" stroke-width="1"/>
 <path d="M53.0,534.5L792.0,534.5" stroke="#EAD7BC" stroke-width="1"/>
 <path d="M53.0,684.5L792.0,684.5" stroke="#D8BF9C" stroke-width="1"/>
-<path d="M92.0,75.0H191.4A4.0,4.0 0 0 1 195.4,79.0V89.0A4.0,4.0 0 0 1 191.4,93.0H92.0Z" fill="#D9661C"/>
+<path d="M92.0,75.0H243.1A4.0,4.0 0 0 1 247.1,79.0V89.0A4.0,4.0 0 0 1 243.1,93.0H92.0Z" fill="#D9661C"/>
 <path d="M92.0,107.0H294.8A4.0,4.0 0 0 1 298.8,111.0V121.0A4.0,4.0 0 0 1 294.8,125.0H92.0Z" fill="#D9661C"/>
 <path d="M92.0,139.0H346.5A4.0,4.0 0 0 1 350.5,143.0V153.0A4.0,4.0 0 0 1 346.5,157.0H92.0Z" fill="#D9661C"/>
 <path d="M92.0,171.0H243.1A4.0,4.0 0 0 1 247.1,175.0V185.0A4.0,4.0 0 0 1 243.1,189.0H92.0Z" fill="#D9661C"/>
@@ -28,10 +28,10 @@
 <path d="M524.2,684.0V673.0A4.0,4.0 0 0 1 528.2,669.0H544.2A4.0,4.0 0 0 1 548.2,673.0V684.0Z" fill="#D9661C"/>
 <path d="M581.0,684.0V653.0A4.0,4.0 0 0 1 585.0,649.0H601.0A4.0,4.0 0 0 1 605.0,653.0V684.0Z" fill="#D9661C"/>
 <path d="M637.9,684.0V678.0A4.0,4.0 0 0 1 641.9,674.0H657.9A4.0,4.0 0 0 1 661.9,678.0V684.0Z" fill="#D9661C"/>
-<path d="M751.6,684.0V678.0A4.0,4.0 0 0 1 755.6,674.0H771.6A4.0,4.0 0 0 1 775.6,678.0V684.0Z" fill="#D9661C"/>
+<path d="M751.6,684.0V673.0A4.0,4.0 0 0 1 755.6,669.0H771.6A4.0,4.0 0 0 1 775.6,673.0V684.0Z" fill="#D9661C"/>
 <text x="28.0" y="44.0" font-size="16" fill="#2B1B10" font-weight="600">Downloads per release</text>
 <text x="82.0" y="88.0" font-size="14" fill="#6B5442" text-anchor="end" style="font-variant-numeric: tabular-nums">0.8.5</text>
-<text x="203.4" y="88.5" font-size="14" fill="#2B1B10" font-weight="600">2</text>
+<text x="255.1" y="88.5" font-size="14" fill="#2B1B10" font-weight="600">3</text>
 <text x="82.0" y="120.0" font-size="14" fill="#6B5442" text-anchor="end" style="font-variant-numeric: tabular-nums">0.8.1</text>
 <text x="306.8" y="120.5" font-size="14" fill="#2B1B10" font-weight="600">4</text>
 <text x="82.0" y="152.0" font-size="14" fill="#6B5442" text-anchor="end" style="font-variant-numeric: tabular-nums">0.8.0</text>
@@ -55,7 +55,7 @@
 <text x="82.0" y="440.0" font-size="14" fill="#6B5442" text-anchor="end" style="font-variant-numeric: tabular-nums">5 older</text>
 <text x="772.1" y="440.5" font-size="14" fill="#2B1B10" font-weight="600">13</text>
 <text x="28.0" y="496.0" font-size="16" fill="#2B1B10" font-weight="600">Downloads per day</text>
-<text x="763.6" y="667.0" font-size="13" fill="#2B1B10" font-weight="600" text-anchor="middle">2</text>
+<text x="763.6" y="662.0" font-size="13" fill="#2B1B10" font-weight="600" text-anchor="middle">3</text>
 <text x="81.4" y="567.0" font-size="13" fill="#2B1B10" font-weight="600" text-anchor="middle">22</text>
 <text x="43.0" y="688.5" font-size="12" fill="#7A6450" text-anchor="end" style="font-variant-numeric: tabular-nums">0</text>
 <text x="43.0" y="638.5" font-size="12" fill="#7A6450" text-anchor="end" style="font-variant-numeric: tabular-nums">10</text>
