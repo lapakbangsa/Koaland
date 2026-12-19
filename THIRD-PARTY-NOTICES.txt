@@ -11,6 +11,12 @@ Data sources (no code, but their terms apply to the data shown)
   15 minutes. Koaland is not affiliated with Yahoo.
 - Stockbit (stockbit.com): fallback for IDX prices when Yahoo fails.
   Public pages, no login. Koaland is not affiliated with Stockbit.
+- OpenStreetMap (openstreetmap.org, ODbL): village, district and city
+  search in Weather and Prayer Times, and naming the village or
+  district a GPS point sits in, through Nominatim
+  (nominatim.openstreetmap.org), asked only on an explicit search or
+  a location you asked for.
+  Attribution: "© OpenStreetMap contributors".
 - GeoNames (geonames.org, CC BY 4.0): the world-city list for Prayer Times
   (`site/places/1/`, built by tools/make_world_places.py). Attribution:
   "Geographical data © GeoNames, licensed under CC BY 4.0
@@ -941,6 +947,264 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+------------------------------------------------------------------------------
+Meteocons (weather icons)
+
+Used for: the Weather page's condition icons. Fourteen fill-style icons
+(clear/partly-cloudy/overcast/fog by day and night, drizzle, rain, sleet,
+snow, thunderstorms by day and night) from Meteocons by Bas Milius
+(https://meteocons.com/icons/, https://github.com/basmilius/weather-icons)
+are bundled as 96 px rasters in crates/koaland/res/meteocons/, with the
+official SVGs they were rendered from kept beside them.
+
+Its license (MIT), unchanged:
+
+Copyright (c) 2020-2024 Bas Milius
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+------------------------------------------------------------------------------
+Chat app marks (WhatsApp, Telegram, Phone Link)
+
+Used for: the notice disc when a message from one of those apps shows
+on the island (crates/koaland/src/icons.rs). The marks are their
+owners' trademarks, shown only to say who sent the notice; Koaland is
+not affiliated with WhatsApp, Telegram or Microsoft.
+
+- WhatsApp: the solid bubble-and-handset path is Google Material
+  Icons' WhatsApp icon, licensed under the Apache License 2.0 (the
+  license text is reproduced in full in the BoringSSL section above).
+  Source: https://fonts.google.com/icons
+- Telegram: the paper-plane path is Simple Icons' Telegram icon,
+  released under CC0 1.0 (public domain dedication), scaled to fill
+  the icon grid. Source: https://simpleicons.org/
+- Phone Link: the two overlapping screens are redrawn by Koaland
+  after Microsoft's Phone Link mark; no Microsoft file is copied.
+
+------------------------------------------------------------------------------
+NotDynamicIsland and ZephBar (Glass host backdrop)
+
+Used for: the Glass theme's Windows 11 host backdrop composition shape
+(one window without a redirection bitmap, a Gaussian-blurred host
+backdrop brush clipped to the notch silhouette under the island's swap
+chain), the Gaussian blur composition effect bridge and the notch clip
+geometry in crates/koaland/src/host_backdrop.rs, adapted from
+NotDynamicIsland; the warning that a non-packaged Win32 window must
+assert DWMWA_USE_HOSTBACKDROPBRUSH or the brush paints solid black is
+ZephBar's.
+
+Sources: https://github.com/Sarashinaa/NotDynamicIsland and
+https://github.com/lijianqiao/ZephBar
+
+Their licenses (MIT), unchanged:
+
+MIT License
+
+Copyright (c) 2026 Ananta Galih Mahardika
+Copyright (c) 2026 lijianqiao
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+------------------------------------------------------------------------------
+D-Island (Glass lens backdrop)
+
+Based on D-Island by h7 (ibuildrigs) - https://github.com/H7gamer/d-island
+
+Used for: the Glass theme's refractive backdrop on Windows
+(crates/koaland/src/disland_backdrop.rs and the lens geometry in
+crates/koaland-core/src/glass.rs): live DWM window thumbnails as
+DirectComposition visuals in a window beneath the island, blurred and
+clipped to the body, with lens rings and colour fringing at the rim, and
+the child-process probe that verifies the private thumbnail API per
+Windows build. The design and numbers follow D-Island's GPU glass,
+reimplemented in Rust for Koaland's notch and lyrics card.
+
+Koaland is a modified version of that part of D-Island, modified by the
+Koaland maintainers (Lapak Bangsa). It is not an official D-Island
+release, and it is not affiliated with or endorsed by h7 (ibuildrigs).
+Koaland has its own name and icon, different from D-Island's. Official
+D-Island releases come only from https://github.com/H7gamer/d-island and
+https://ibuildrigs.com.
+
+Source: https://github.com/H7gamer/d-island
+
+Its license (D-Island License 1.0, LICENSE.txt), unchanged:
+
+D-ISLAND LICENSE
+Version 1.0
+Included with D-Island 1.4.1
+
+Copyright (c) 2026 h7 (ibuildrigs). All rights not expressly granted in this license are reserved.
+https://github.com/H7gamer/d-island - https://ibuildrigs.com
+
+This license applies to D-Island version 1.1.0 and later ("the Software"), including its source code, documentation and installer. Earlier versions were released under the Apache License 2.0, and copies of those versions remain available under that license.
+
+In short: you may use, study, modify and share D-Island, including commercially, as long as you credit the author visibly, keep users informed and in control of their data, and never use it to harm or deceive people. The full terms follow.
+
+
+1. DEFINITIONS
+
+"Licensor" means h7 (ibuildrigs), the copyright holder.
+"You" means the person or organisation exercising rights under this license.
+"Distribute" means to make the Software or a Modified Version available to anyone else, in source or compiled form, by any means, including online services that let others download it.
+"Modified Version" means any work that contains, modifies or is derived from the Software or a substantial part of it.
+
+
+2. PERMISSIONS
+
+Subject to the conditions in sections 3 and 4, the Licensor grants You a worldwide, royalty-free, non-exclusive license to:
+a) use the Software for any lawful purpose, personal or commercial;
+b) read, study and modify its source code;
+c) Distribute the Software and Modified Versions, free of charge or for a fee.
+
+
+3. CONDITIONS FOR DISTRIBUTION
+
+If You Distribute the Software or a Modified Version, You must:
+
+a) Credit the author visibly. Show the following text where users can see it while using the software, at least in its About, credits or settings screen (and, for software without such a screen, in its README and on every download page):
+
+    Based on D-Island by h7 (ibuildrigs) - https://github.com/H7gamer/d-island
+
+   The credit must be readable, and must not be hidden, removed, shortened or made misleading.
+
+b) Include this license (LICENSE.txt), NOTICE.txt and THIRD-PARTY-NOTICES.txt, and keep all copyright notices in the source files.
+
+c) For a Modified Version: state clearly that it has been modified and by whom, that it is not an official D-Island release, and give it a name and icon that are clearly different from D-Island's.
+
+d) Include an accurate privacy statement for what You Distribute (You may adapt PRIVACY.txt). If Your version collects, stores or sends any information that the official version does not, describe it there and obtain users' informed consent before doing so.
+
+
+4. PROHIBITED USES
+
+Whether or not You Distribute it, You must not use the Software, a Modified Version or any part of its code to:
+
+a) create, distribute or disguise malware, spyware, stalkerware or adware, or any software that installs, runs, hides, persists or collects information without the informed consent of the person using the computer;
+
+b) monitor, record, collect or transmit anyone's notifications, messages, clipboard contents, keystrokes, calendar, location, audio, screen contents, files or other personal information without their knowledge and consent;
+
+c) disable, bypass or hide consent and privacy protections of Windows or of the Software, including permission prompts, the microphone and camera indicator, and the handling of content that password managers mark as private;
+
+d) impersonate the Licensor, the Software, an official D-Island release, or any other person, company or product;
+
+e) break any law that applies to You.
+
+
+5. NAMES AND TRADEMARKS
+
+This license does not grant any right to use the names "D-Island", "h7" or "ibuildrigs", or the D-Island icon, except to give the credit required by section 3(a) and to describe the origin of the work truthfully.
+
+
+6. CONTRIBUTIONS
+
+Contributions submitted to the official repository are accepted only under the D-Island Contributor License Agreement (CLA.md). It lets the Licensor include contributions in the Software and license them under this or other terms, while contributors keep their copyright.
+
+
+7. PATENTS
+
+Each contributor grants You a royalty-free, worldwide patent license, for its contributions as included in the Software, to make, use, sell and Distribute them as permitted by this license. This patent license ends for You if You start patent litigation claiming that the Software infringes a patent.
+
+
+8. TERMINATION
+
+Your rights under this license end automatically if You break any of its terms.
+
+If it is Your first breach of section 3 and You fix it within 30 days of becoming aware of it, Your rights are restored. Rights ended for a breach of section 4 are not restored.
+
+When Your rights end, You must stop using and Distributing the Software and Modified Versions. People who received copies from You keep their own rights as long as they comply with this license.
+
+
+9. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. Some features rely on undocumented or unofficial Windows and third-party interfaces (for example the GPU blur, Do Not Disturb detection and Apple Music motion artwork) that may stop working at any time. Using third-party services through the Software is subject to those services' own terms.
+
+
+10. LIMITATION OF LIABILITY
+
+TO THE EXTENT PERMITTED BY LAW, IN NO EVENT SHALL THE LICENSOR OR ANY CONTRIBUTOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+
+11. OFFICIAL RELEASES
+
+Official releases come only from https://github.com/H7gamer/d-island (GitHub Releases) and https://ibuildrigs.com. Copies from anywhere else are not authorised, checked or supported by the Licensor; anyone who installs them does so at their own risk.
+
+
+12. GENERAL
+
+If any part of this license is held unenforceable, the rest remains in effect. The Licensor may publish new versions of this license; each version of the Software is covered by the license included with it.
+
+Contact: https://ibuildrigs.com
+
+Its notice (NOTICE.txt), unchanged:
+
+D-Island
+Copyright 2026 h7 (ibuildrigs) and the D-Island contributors.
+Created by h7 (ibuildrigs) - https://ibuildrigs.com - https://github.com/H7gamer/d-island
+
+D-Island 1.1.0 and later are licensed under the D-Island License 1.0 (see LICENSE.txt). Versions before 1.1.0 were released under the Apache License 2.0.
+
+
+REQUIRED CREDIT
+
+Anyone who distributes D-Island or a modified version must show this credit where users can see it, at least in the software's About, credits or settings screen (D-Island License, section 3(a)):
+
+    Based on D-Island by h7 (ibuildrigs) - https://github.com/H7gamer/d-island
+
+
+OFFICIAL DISTRIBUTION
+
+Official D-Island releases are published only at:
+- https://github.com/H7gamer/d-island (GitHub Releases of this repository)
+- https://ibuildrigs.com
+
+Copies of D-Island, its installer or modified versions downloaded from anywhere else, including other GitHub repositories, forks, mirrors, download sites, app stores and package managers, are not authorised, checked or supported by h7 or ibuildrigs. They may have been changed, for example to include malware. Anyone who downloads, installs or uses such a copy does so entirely at their own risk.
+
+Because D-Island can read notifications, the clipboard, calendars and media information on a computer, only install it from the official sources above. D-Island's built-in updater only installs official releases from GitHub, and checks each download against the checksum published with it.
+
+
+NAMES AND TRADEMARKS
+
+"D-Island", "h7" and "ibuildrigs" identify the original author and the official releases. The license does not grant permission to use these names or the D-Island icon, except to give the required credit and to describe the origin of the work truthfully. Modified versions must not present themselves as official D-Island releases, and must use a different name and icon.
+
+Apple, iPhone, Dynamic Island, Apple Music and iCloud are trademarks of Apple Inc. Windows, Microsoft, Outlook and Teams are trademarks of Microsoft Corporation. Other names are trademarks of their respective owners. D-Island is an independent project and is not affiliated with, endorsed or sponsored by any of them.
+
+
+THIRD-PARTY COMPONENTS
+
+D-Island includes open-source components under their own licenses; see THIRD-PARTY-NOTICES.txt.
 
 ------------------------------------------------------------------------------
 Rust crates built into koaland.exe
