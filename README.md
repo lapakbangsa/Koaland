@@ -88,6 +88,10 @@ Mac (macOS 14 and later, Apple Silicon and Intel): download `Koaland-0.8.5-mac.d
 
 Windows, Mac and Microsoft Store v0.8.5 are released — see [Releases](https://github.com/lapakbangsa/Koaland/releases). The Windows build is tested on a Windows PC; the Mac build is built on a Codemagic macOS machine and has not yet been tested on a real Mac.
 
+## Translations
+
+Koaland's interface translations are being prepared and reviewed on Crowdin — they are not part of the released v0.8.5 yet. If you are a native speaker of Indonesian, Spanish, Brazilian Portuguese, German, French, Japanese, Korean, Simplified Chinese or Traditional Chinese, you can help correct the draft translations here: [Koaland on Crowdin](https://crowdin.com/project/koaland).
+
 ## Licence
 
 MIT — see [`LICENSE`](LICENSE) and [`THIRD-PARTY-NOTICES.txt`](THIRD-PARTY-NOTICES.txt). Koaland's own brand (name, koala mark, installer art) is Koaland's; the underlying code keeps the MIT licence and the Jatevo Labs attribution. The Glass theme's lens backdrop is based on D-Island by h7 (ibuildrigs) - https://github.com/H7gamer/d-island, under the D-Island License 1.0; Koaland is a modified version of that part, not an official D-Island release — see [`THIRD-PARTY-NOTICES.txt`](THIRD-PARTY-NOTICES.txt). The adzan audio in the Prayer add-on is CC BY-SA 4.0 (Atcovi, via Wikimedia Commons) — see [`THIRD-PARTY-NOTICES.txt`](THIRD-PARTY-NOTICES.txt).
