@@ -8,7 +8,7 @@
 
 <p align="center"><sub>Free &nbsp;·&nbsp; Windows 10 and 11 &nbsp;·&nbsp; macOS 14 and later &nbsp;·&nbsp; No Koaland account &nbsp;·&nbsp; Local-first</sub></p>
 
-<p align="center"><a href="https://github.com/lapakbangsa/Koaland/releases">Download Koaland v0.8.5 for Windows</a> &nbsp;·&nbsp; <a href="https://apps.microsoft.com/detail/9NTSN95W9T5L">Get it from Microsoft Store</a></p>
+<p align="center"><a href="https://koaland.id/">Website</a> &nbsp;·&nbsp; <a href="https://github.com/lapakbangsa/Koaland/releases">Download Koaland v0.8.5 for Windows</a> &nbsp;·&nbsp; <a href="https://apps.microsoft.com/detail/9NTSN95W9T5L">Get it from Microsoft Store</a></p>
 
 <p align="center"><sub>Windows, Mac and the Microsoft Store are v0.8.5; Downloader and AI usage are built into the Store version.</sub></p>
 
