@@ -1,6 +1,6 @@
 {
   "repo": "lapakbangsa/Koaland",
-  "checked_at": "2026-12-24T10:36:00Z",
+  "checked_at": "2026-12-25T00:18:59Z",
   "since": "2026-12-05",
   "downloads": 71,
   "github_count": 71,
@@ -282,6 +282,10 @@
     {
       "date": "2026-12-24",
       "downloads": 15
+    },
+    {
+      "date": "2026-12-25",
+      "downloads": 0
     }
   ]
 }
