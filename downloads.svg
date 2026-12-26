@@ -19,17 +19,17 @@
 <path d="M92.0,363.0H237.4A4.0,4.0 0 0 1 241.4,367.0V377.0A4.0,4.0 0 0 1 237.4,381.0H92.0Z" fill="#D9661C"/>
 <path d="M92.0,395.0H312.0A4.0,4.0 0 0 1 316.0,399.0V409.0A4.0,4.0 0 0 1 312.0,413.0H92.0Z" fill="#D9661C"/>
 <path d="M92.0,427.0H573.4A4.0,4.0 0 0 1 577.4,431.0V441.0A4.0,4.0 0 0 1 573.4,445.0H92.0Z" fill="#D9661C"/>
-<path d="M60.8,684.0V578.0A4.0,4.0 0 0 1 64.8,574.0H80.1A4.0,4.0 0 0 1 84.1,578.0V684.0Z" fill="#D9661C"/>
-<path d="M99.7,684.0V668.0A4.0,4.0 0 0 1 103.7,664.0H119.0A4.0,4.0 0 0 1 123.0,668.0V684.0Z" fill="#D9661C"/>
-<path d="M177.5,684.0V673.0A4.0,4.0 0 0 1 181.5,669.0H196.8A4.0,4.0 0 0 1 200.8,673.0V684.0Z" fill="#D9661C"/>
-<path d="M216.4,684.0V653.0A4.0,4.0 0 0 1 220.4,649.0H235.7A4.0,4.0 0 0 1 239.7,653.0V684.0Z" fill="#D9661C"/>
-<path d="M255.3,684.0V683.0A4.0,4.0 0 0 1 259.3,679.0H274.6A4.0,4.0 0 0 1 278.6,683.0V684.0Z" fill="#D9661C"/>
-<path d="M294.1,684.0V668.0A4.0,4.0 0 0 1 298.1,664.0H313.5A4.0,4.0 0 0 1 317.5,668.0V684.0Z" fill="#D9661C"/>
-<path d="M371.9,684.0V673.0A4.0,4.0 0 0 1 375.9,669.0H391.3A4.0,4.0 0 0 1 395.3,673.0V684.0Z" fill="#D9661C"/>
-<path d="M410.8,684.0V653.0A4.0,4.0 0 0 1 414.8,649.0H430.2A4.0,4.0 0 0 1 434.2,653.0V684.0Z" fill="#D9661C"/>
-<path d="M449.7,684.0V678.0A4.0,4.0 0 0 1 453.7,674.0H469.1A4.0,4.0 0 0 1 473.1,678.0V684.0Z" fill="#D9661C"/>
-<path d="M527.5,684.0V673.0A4.0,4.0 0 0 1 531.5,669.0H546.9A4.0,4.0 0 0 1 550.9,673.0V684.0Z" fill="#D9661C"/>
-<path d="M722.0,684.0V613.0A4.0,4.0 0 0 1 726.0,609.0H741.3A4.0,4.0 0 0 1 745.3,613.0V684.0Z" fill="#D9661C"/>
+<path d="M60.4,684.0V578.0A4.0,4.0 0 0 1 64.4,574.0H78.6A4.0,4.0 0 0 1 82.6,578.0V684.0Z" fill="#D9661C"/>
+<path d="M97.3,684.0V668.0A4.0,4.0 0 0 1 101.3,664.0H115.5A4.0,4.0 0 0 1 119.5,668.0V684.0Z" fill="#D9661C"/>
+<path d="M171.2,684.0V673.0A4.0,4.0 0 0 1 175.2,669.0H189.4A4.0,4.0 0 0 1 193.4,673.0V684.0Z" fill="#D9661C"/>
+<path d="M208.2,684.0V653.0A4.0,4.0 0 0 1 212.2,649.0H226.4A4.0,4.0 0 0 1 230.4,653.0V684.0Z" fill="#D9661C"/>
+<path d="M245.1,684.0V683.0A4.0,4.0 0 0 1 249.1,679.0H263.3A4.0,4.0 0 0 1 267.3,683.0V684.0Z" fill="#D9661C"/>
+<path d="M282.1,684.0V668.0A4.0,4.0 0 0 1 286.1,664.0H300.3A4.0,4.0 0 0 1 304.3,668.0V684.0Z" fill="#D9661C"/>
+<path d="M356.0,684.0V673.0A4.0,4.0 0 0 1 360.0,669.0H374.2A4.0,4.0 0 0 1 378.2,673.0V684.0Z" fill="#D9661C"/>
+<path d="M392.9,684.0V653.0A4.0,4.0 0 0 1 396.9,649.0H411.1A4.0,4.0 0 0 1 415.1,653.0V684.0Z" fill="#D9661C"/>
+<path d="M429.9,684.0V678.0A4.0,4.0 0 0 1 433.9,674.0H448.1A4.0,4.0 0 0 1 452.1,678.0V684.0Z" fill="#D9661C"/>
+<path d="M503.8,684.0V673.0A4.0,4.0 0 0 1 507.8,669.0H522.0A4.0,4.0 0 0 1 526.0,673.0V684.0Z" fill="#D9661C"/>
+<path d="M688.5,684.0V613.0A4.0,4.0 0 0 1 692.5,609.0H706.7A4.0,4.0 0 0 1 710.7,613.0V684.0Z" fill="#D9661C"/>
 <text x="28.0" y="44.0" font-size="16" fill="#2B1B10" font-weight="600">Downloads per release</text>
 <text x="82.0" y="88.0" font-size="14" fill="#6B5442" text-anchor="end" style="font-variant-numeric: tabular-nums">0.8.5</text>
 <text x="772.1" y="88.5" font-size="14" fill="#2B1B10" font-weight="600">18</text>
@@ -56,14 +56,14 @@
 <text x="82.0" y="440.0" font-size="14" fill="#6B5442" text-anchor="end" style="font-variant-numeric: tabular-nums">5 older</text>
 <text x="585.4" y="440.5" font-size="14" fill="#2B1B10" font-weight="600">13</text>
 <text x="28.0" y="496.0" font-size="16" fill="#2B1B10" font-weight="600">Downloads per day</text>
-<text x="772.6" y="677.0" font-size="13" fill="#2B1B10" font-weight="600" text-anchor="middle">0</text>
-<text x="72.4" y="567.0" font-size="13" fill="#2B1B10" font-weight="600" text-anchor="middle">22</text>
+<text x="773.5" y="677.0" font-size="13" fill="#2B1B10" font-weight="600" text-anchor="middle">0</text>
+<text x="71.5" y="567.0" font-size="13" fill="#2B1B10" font-weight="600" text-anchor="middle">22</text>
 <text x="43.0" y="688.5" font-size="12" fill="#7A6450" text-anchor="end" style="font-variant-numeric: tabular-nums">0</text>
 <text x="43.0" y="638.5" font-size="12" fill="#7A6450" text-anchor="end" style="font-variant-numeric: tabular-nums">10</text>
 <text x="43.0" y="588.5" font-size="12" fill="#7A6450" text-anchor="end" style="font-variant-numeric: tabular-nums">20</text>
 <text x="43.0" y="538.5" font-size="12" fill="#7A6450" text-anchor="end" style="font-variant-numeric: tabular-nums">30</text>
-<text x="772.6" y="704.0" font-size="12" fill="#7A6450" text-anchor="middle">25 Dec</text>
-<text x="500.3" y="704.0" font-size="12" fill="#7A6450" text-anchor="middle">18 Dec</text>
-<text x="228.0" y="704.0" font-size="12" fill="#7A6450" text-anchor="middle">11 Dec</text>
+<text x="773.5" y="704.0" font-size="12" fill="#7A6450" text-anchor="middle">26 Dec</text>
+<text x="514.9" y="704.0" font-size="12" fill="#7A6450" text-anchor="middle">19 Dec</text>
+<text x="256.2" y="704.0" font-size="12" fill="#7A6450" text-anchor="middle">12 Dec</text>
 </g>
 </svg>
