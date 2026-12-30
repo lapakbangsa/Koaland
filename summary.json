@@ -1,14 +1,14 @@
 {
   "repo": "lapakbangsa/Koaland",
-  "checked_at": "2026-12-30T08:42:03Z",
+  "checked_at": "2026-12-30T18:00:26Z",
   "since": "2026-12-05",
-  "downloads": 72,
-  "github_count": 72,
+  "downloads": 76,
+  "github_count": 76,
   "ci_count": 0,
-  "last_7_days": 16,
+  "last_7_days": 20,
   "latest": {
     "release": "v0.8.5",
-    "downloads": 19
+    "downloads": 23
   },
   "stars": 0,
   "forks": 0,
@@ -17,13 +17,13 @@
     {
       "release": "v0.8.5",
       "published": "2026-12-19T14:14:09Z",
-      "downloads": 19,
-      "github_count": 19,
+      "downloads": 23,
+      "github_count": 23,
       "ci_count": 0,
       "files": {
-        "Koaland-0.8.5-mac.dmg": 11,
+        "Koaland-0.8.5-mac.dmg": 13,
         "Koaland-Mac.dmg": 0,
-        "Koaland-Setup-0.8.5.exe": 7,
+        "Koaland-Setup-0.8.5.exe": 9,
         "Koaland-Setup.exe": 1
       }
     },
@@ -305,7 +305,7 @@
     },
     {
       "date": "2026-12-30",
-      "downloads": 1
+      "downloads": 5
     }
   ]
 }
