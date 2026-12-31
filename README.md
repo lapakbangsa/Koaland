@@ -2,9 +2,9 @@
 
 <h1 align="center">76 downloads</h1>
 
-<p align="center">of Koaland for Windows and Mac, from GitHub since 5 Dec 2026<br>Latest release, 0.8.5: <b>23</b> · Last 7 days: <b>20</b> · <b>0</b> stars on GitHub</p>
+<p align="center">of Koaland for Windows and Mac, from GitHub since 5 Dec 2026<br>Latest release, 0.8.5: <b>23</b> · Last 7 days: <b>5</b> · <b>0</b> stars on GitHub</p>
 
-<p align="center"><img src="downloads.svg" width="820" alt="Bar chart of downloads per release: 0.8.5 23, 0.8.1 4, 0.8.0 5, 0.7.0 3, 0.6.1 4, 0.6.0 6, 0.5.0 3, 0.4.3 3, 0.4.2 2, 0.4.1 4, 0.4.0 6, 5 older 13; and per day, for the last 24 days"></p>
+<p align="center"><img src="downloads.svg" width="820" alt="Bar chart of downloads per release: 0.8.5 23, 0.8.1 4, 0.8.0 5, 0.7.0 3, 0.6.1 4, 0.6.0 6, 0.5.0 3, 0.4.3 3, 0.4.2 2, 0.4.1 4, 0.4.0 6, 5 older 13; and per day, for the last 25 days"></p>
 
 ## Per release
 
@@ -32,7 +32,8 @@
 
 | Day | Downloads |
 | --- | --: |
-| Today | 5 |
+| Today | 0 |
+| 30 Dec 2026 | 5 |
 | 29 Dec 2026 | 0 |
 | 28 Dec 2026 | 0 |
 | 27 Dec 2026 | 0 |
@@ -73,4 +74,4 @@
 
 </details>
 
-<sub>Updated 30 Dec 2026, 18:00 UTC by [Download stats](https://github.com/lapakbangsa/Koaland/actions/workflows/metrics.yml), every hour · Data: [downloads](data/downloads.csv), [CI downloads](data/ci-downloads.csv), [stars](data/repo.csv), [summary.json](summary.json)</sub>
+<sub>Updated 31 Dec 2026, 03:07 UTC by [Download stats](https://github.com/lapakbangsa/Koaland/actions/workflows/metrics.yml), every hour · Data: [downloads](data/downloads.csv), [CI downloads](data/ci-downloads.csv), [stars](data/repo.csv), [summary.json](summary.json)</sub>
